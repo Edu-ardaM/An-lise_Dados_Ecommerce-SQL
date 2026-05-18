@@ -1,27 +1,36 @@
-## 📁 Estrutura do Projeto
+# 📊 Projeto E-commerce: Análise de Dados e Insights com SQL
 
-Para facilitar a organização e o entendimento, o projeto foi dividido nos seguintes arquivos:
+Este projeto prático simula a estruturação de um banco de dados de e-commerce e a extração de indicadores de desempenho (KPIs) para tomada de decisões de negócio.
 
-* **01_setup_banco.sql**: Script de criação das tabelas (DDL) e inserção dos dados fictícios (DML).
-* **02_analises_negocio.sql**: Consultas desenvolvidas para responder perguntas de negócio e gerar relatórios.
-* **INSIGHTS.md**: Relatório detalhado com as conclusões extraídas dos dados.
+---
 
-## Tecnologias e Conceitos Aplicados
+## 📈 Relatório de Insights Extraídos
 
-Neste projeto, demonstrei habilidades fundamentais em SQL, como:
+### 1. Comportamento e Fidelização do Cliente
+* **Recorrência de Compra:** A cliente **Ana Silva** apresentou a maior fidelidade no período, realizando **3 pedidos** distintos.
+* **Recompra:** Identificamos um comportamento de recompra em clientes como **Ana Silva, Elena Pires e João Gomes**, o que sugere potencial para criação de programas de fidelidade.
+* **Alcance Geográfico:** A base de clientes possui um **amplo alcance nacional**, com vendas distribuídas por diversas cidades brasileiras.
 
-- **Modelagem de Dados**: Criação de tabelas com chaves primárias (PRIMARY KEY) e estrangeiras (FOREIGN KEY).
-- **Relacionamentos**: Uso de JOIN para conectar dados de diferentes tabelas.
-- **Agregações**: Cálculo de métricas financeiras com SUM, COUNT e AVG.
-- **Filtros e Ordenação**: Organização de dados com WHERE, GROUP BY e ORDER BY.
+### 2. Análise de Faturamento e Produtos
+* **Produtos High-Ticket:** O **Smartphone Samsung S23** destacou-se pelo alto faturamento individual, consolidando-se como um item de alto valor agregado.
+* **Impacto no Faturamento:** Itens de tecnologia pesada (Notebook, Smartphone e Placa de Vídeo) são os principais responsáveis pelo volume financeiro total.
 
-## Destaques das Análises
+### 3. Gestão de Inventário e Riscos
+* **Alerta de Estoque Crítico:** Identificamos necessidade de reposição imediata para os seguintes produtos com níveis baixos de estoque:
+  * Placa de Vídeo RTX
+  * Impressora Jato de Tinta
+  * Cadeira Gamer
+  * Microfone Condensador
+  * Mesa de Escritório
 
-As consultas SQL realizadas permitiram identificar:
+### 4. Eficiência Operacional
+* **Processo de Vendas:** A presença de pedidos com status **"Cancelado"** e **"Pendente"** revela oportunidades para melhorias no fluxo de checkout ou suporte ao cliente para evitar a perda de conversões.
 
-1. **Fidelização**: Clientes com maior frequência de pedidos.
-2. **Financeiro**: Produtos que mais impactam o faturamento total.
-3. **Logística**: Itens com estoque em nível crítico que necessitam de reposição.
+---
+
+## 📁 Estrutura do Repositório
+* **`01_setup_banco.sql`**: Script de criação das tabelas e inserção dos dados fictícios.
+* **`02_analises_negocio.sql`**: Consultas desenvolvidas para responder às perguntas de negócio.
 
 ---
 **Desenvolvido por Maria Eduarda** *Estudante de Ciência da Computação - Focada em Análise de Dados e BI.*
