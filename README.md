@@ -9,12 +9,12 @@ Este projeto prático simula a estruturação de um banco de dados de e-commerce
 ## 🛠 Tecnologias Utilizadas
 
 - SQL
-- MySQL
+- DBeaver
+- PostgreSQL
 - Git
 - GitHub
 - Modelagem Relacional
 - Análise de Dados
-- Business Intelligence (BI)
 
 ---
 
