@@ -1,10 +1,10 @@
-# 📊 Projeto E-commerce: Análise de Dados e Insights com SQL
+# Projeto E-commerce: Análise de Dados e Insights com SQL
 
 Este projeto prático simula a estruturação de um banco de dados de e-commerce e a extração de indicadores de desempenho (KPIs) para tomada de decisões de negócio.
 
 ---
 
-## 📈 Relatório de Insights Extraídos
+## Relatório de Insights Extraídos
 
 ### 1. Comportamento e Fidelização do Cliente
 * **Recorrência de Compra:** A cliente **Ana Silva** apresentou a maior fidelidade no período, realizando **3 pedidos** distintos.
