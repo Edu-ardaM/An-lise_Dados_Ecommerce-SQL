@@ -3,7 +3,7 @@
 Este projeto prático simula a estruturação de um banco de dados de e-commerce e a extração de indicadores de desempenho (KPIs) para tomada de decisões de negócio.
 
 ## MER - Diagrama 
-![MER](./Diagram_MER.png)
+![MER](./Diagram%20MER.png)
 ---
 
 ## 🛠 Tecnologias Utilizadas
