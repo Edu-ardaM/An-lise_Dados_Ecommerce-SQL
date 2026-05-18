@@ -4,6 +4,18 @@ Este projeto prático simula a estruturação de um banco de dados de e-commerce
 
 ---
 
+## 🛠 Tecnologias Utilizadas
+
+- SQL
+- MySQL
+- Git
+- GitHub
+- Modelagem Relacional
+- Análise de Dados
+- Business Intelligence (BI)
+
+---
+
 ## Relatório de Insights Extraídos
 
 ### 1. Comportamento e Fidelização do Cliente
@@ -33,4 +45,5 @@ Este projeto prático simula a estruturação de um banco de dados de e-commerce
 * **`02_analises_negocio.sql`**: Consultas desenvolvidas para responder às perguntas de negócio.
 
 ---
-**Desenvolvido por Maria Eduarda** *Estudante de Ciência da Computação - Focada em Análise de Dados e BI.*
+**Desenvolvido por Maria Eduarda**  
+*Estudante de Ciência da Computação - Focada em Análise de Dados e BI.*
