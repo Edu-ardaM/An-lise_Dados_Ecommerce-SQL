@@ -1,6 +1,7 @@
 # Projeto E-commerce: Análise de Dados e Insights com SQL
 
-Este projeto prático simula a estruturação de um banco de dados de e-commerce e a extração de indicadores de desempenho (KPIs) para tomada de decisões de negócio.
+Projeto de análise de dados em cenário de e-commerce utilizando SQL para extração de insights de negócio a partir de um banco de dados relacional.
+O objetivo é analisar o comportamento de clientes, desempenho de produtos e eficiência operacional, apoiando a tomada de decisão com base em dados.
 
 ## MER - Diagrama 
 ![MER](./Diagram%20MER.png)
